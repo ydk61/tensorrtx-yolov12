@@ -1,3 +1,5 @@
+
+
 ## Introduction
 
 Yolov12 model supports TensorRT-8.
@@ -69,7 +71,7 @@ cd ultralytics-8.3.63
 to download other models, replace 'yolov12n-seg.pt' with 'yolov12s-seg.pt', 'yolov12m-seg.pt', 'yolov12l-seg.pt' or 'yolov12x-seg.pt'
 # Generate .wts
 cp [PATH-TO-TENSORRTX]/yolov12/gen_wts.py .
-python gen_wts.py -w yolov12n-seg.pt -o yolov12n-seg.wts -t detect
+python gen_wts.py -w yolov12n-seg.pt -o yolov12n-seg.wts -t seg
 # A file 'yolov12n-seg.wts' will be generated.
 ```
 
